@@ -5,7 +5,7 @@ name = "Adminer"
 description.en = "Database management tool"
 description.fr = "Gestionnaire de base de données"
 
-version = "6.3.1~ynh1"
+version = "6.3.2~ynh1"
 
 maintainers = []
 
@@ -49,8 +49,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/vrana/adminer/releases/download/v6.3.1/adminer-6.3.1.php"
-    sha256 = "a9aed04e4e68c4e46283804a69ee70cad4fbf23203b46470b760868b2fd9bd76"
+    url = "https://github.com/vrana/adminer/releases/download/v6.3.2/adminer-6.3.2.php"
+    sha256 = "ce483970a327d069b1e07e979b1e5fe201f5ba831a6f133b16edb8e404fc8ee3"
     rename= "index.php"
     in_subdir = false
     autoupdate.strategy = "latest_github_release"
